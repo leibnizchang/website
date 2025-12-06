@@ -1,0 +1,133 @@
+:root{
+  --bg: #f6f9fc;
+  --card: #ffffff;
+  --text: #0b1220;
+  --muted: #596675;
+  --accent: #ff6b6b;
+  --accent-2: #3b82f6;
+  --radius: 12px;
+  --container-max: 1100px;
+  --gap: 20px;
+}
+
+/* Reset / base */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: "Noto Sans TC", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+}
+
+/* container */
+.container{
+  width:calc(100% - 40px);
+  max-width:var(--container-max);
+  margin:0 auto;
+}
+
+/* nav */
+.nav{background:transparent; position:sticky; top:0; z-index:30; padding:14px 0}
+.nav-inner{display:flex; align-items:center; justify-content:space-between}
+.logo{font-weight:700; color:var(--text)}
+.nav-links a{margin-left:18px; color:var(--muted); text-decoration:none}
+.nav-links .btn{margin-left:12px}
+
+/* hero */
+.hero{padding:48px 0; background:linear-gradient(135deg, rgba(59,130,246,0.06), rgba(255,107,107,0.04))}
+.hero-inner{display:flex; gap:var(--gap); align-items:center; flex-wrap:wrap}
+.hero-text{flex:1 1 420px}
+.hero-text h1{font-size:clamp(26px,4.5vw,44px); margin:0 0 12px}
+.lead{color:var(--muted); margin:0 0 18px}
+.hero-media{flex:0 0 420px; text-align:right}
+.hero-media img{max-width:100%; border-radius:12px; box-shadow:0 10px 30px rgba(11,21,40,0.08)}
+
+/* buttons */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  padding:10px 16px; border-radius:10px; cursor:pointer; border:1px solid transparent;
+  text-decoration:none; color:inherit;
+}
+.btn.large{padding:14px 20px; font-weight:600}
+.btn.small{padding:6px 10px; font-size:14px}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2)); color:#fff}
+.btn.ghost{background:transparent; border:1px solid rgba(11,21,40,0.06); color:var(--text)}
+
+/* guarantee */
+.guarantee{display:flex; gap:12px; list-style:none; padding:10px 0 0; margin:0; color:var(--muted)}
+.guarantee li{background:#fff; padding:8px 12px; border-radius:999px; box-shadow:0 6px 18px rgba(11,21,40,0.03)}
+
+/* features */
+.features{padding:40px 0}
+.features h2{margin-top:0; color:var(--accent-2)}
+.feature-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:18px}
+.feature{background:var(--card); padding:18px; border-radius:12px; box-shadow:0 8px 24px rgba(11,21,40,0.04)}
+
+/* testimonials */
+.testimonials{padding:36px 0}
+.cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin-top:12px}
+.card{background:linear-gradient(180deg,#fff,#fbfdff); padding:18px; border-radius:12px; box-shadow:0 8px 24px rgba(11,21,40,0.04)}
+
+/* signup */
+.signup{padding:36px 0}
+.signup-inner{display:flex; gap:24px; align-items:flex-start; flex-wrap:wrap}
+.signup-content{flex:1 1 520px; background:var(--card); padding:20px; border-radius:12px; box-shadow:0 10px 30px rgba(11,21,40,0.05)}
+.signup-side{flex:0 0 260px}
+.stats{background:linear-gradient(180deg,#fff,#f7fbff); padding:18px; border-radius:12px; box-shadow:0 6px 20px rgba(11,21,40,0.04)}
+.stats div{display:flex; flex-direction:column; gap:6px; padding:8px 0}
+.stats strong{font-size:20px; color:var(--accent-2)}
+
+/* form */
+.lead-form .form-row{display:flex; gap:12px; margin-bottom:12px; flex-wrap:wrap}
+.lead-form input[type="text"],
+.lead-form input[type="email"],
+.lead-form input[type="tel"]{
+  flex:1 1 200px; padding:12px; border-radius:8px; border:1px solid #e6eef8; background:#fff;
+}
+.lead-form button{min-width:140px}
+
+/* footer */
+.footer{padding:20px 0; color:var(--muted)}
+.foot-inner{display:flex; justify-content:space-between; gap:12px; align-items:center; flex-wrap:wrap}
+
+/* small screens */
+@media (max-width:880px){
+  .hero-media{order:2; text-align:center}
+  .hero-text{order:1}
+  .signup-inner{flex-direction:column}
+  .signup-side{flex:1 1 auto}
+  .nav-links{display:none}
+}
+````markdown name=README.md
+```markdown
+# 一頁式廣告範例 (One-page Landing)
+
+這是一個簡潔的一頁式廣告範例，包含：
+- index.html：主頁
+- css/styles.css：樣式
+
+快速開始
+1. 把檔案放到你的 repo：
+   - index.html 放在專案根目錄
+   - css/styles.css 放在 css/ 資料夾（若不存在，可直接在 GitHub 網頁版建立：Create new file，輸入 `css/styles.css`）
+2. 如果使用本機：
+   - git add index.html css/styles.css
+   - git commit -m "Add one-page landing"
+   - git push origin main
+
+如何自訂
+- 更換 Logo / 品牌：編輯 index.html 中 .logo 內容，或將圖片放到 assets/ 並用 <img> 替換文字 logo。
+- 更換英雄圖：修改 index.html 中 hero-media 的 img src（建議放到 repo 的 assets/ 或使用 CDN / Unsplash）。
+- 表單後端：目前表單為靜態範例（action="#" 並用 JS 彈窗）。要收集資料可接 Formspree、Netlify Forms、或你的後端 API。
+
+部署（GitHub Pages）
+1. Push 到 main 分支。
+2. 到 GitHub → Settings → Pages，選 Branch: `main`、Folder: `/ (root)` → Save。
+3. 幾分鐘後，網站將會在：https://<你的使用者名稱>.github.io/<repo 名稱>/ 可見。
+
+要我幫忙嗎？
+- 我可以直接把這些檔案推到你的 repository（leibnizchang/pipapipa-site）。若要我代為推送，請回覆：「幫我推上 repo 到 main」或指定你想要的分支名稱。

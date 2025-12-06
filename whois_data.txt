@@ -1,0 +1,109 @@
+The legal record of your domain registration sent to ICANN WHOIS. For your privacy, Cloudflare redacts WHOIS information from the public listing of your domain.
+
+Domain name:
+PIPAPIPA.UK
+Registry Domain ID:
+Registrar WHOIS Server:
+whois.cloudflare.com
+Registrar URL:
+https://www.cloudflare.com/
+Updated Date:
+2025-12-06T09:29:03Z
+Creation Date:
+2025-12-06T09:29:03Z
+Registrar Registration Expiration Date:
+2027-12-06T09:29:03Z
+Registrar:
+Cloudflare, Inc.
+Registrar IANA ID:
+1910
+Registrar Abuse Contact Email:
+registrar-abuse@cloudflare.com
+Registrar Abuse Contact Phone:
++1-650-319-8936‬
+Domain Status:
+ok (https://www.icann.org/epp#ok)
+Registry Registrant ID:
+Registrant Zip:
+207003
+Registrant City:
+WANLI DISTRICT
+Registrant Email:
+HONGCHHOANMAN@GMAIL.COM
+Registrant Phone:
++886.989670897
+Registrant State:
+NEW TAIPEI CITY
+Registrant Address:
+NO. 20, XIAO 4TH ST.
+Registrant Country:
+TW
+Registrant Last Name:
+CHANG
+Registrant First Name:
+HUNGCHANG
+Registrant Organization:
+PIPAPIPA ART
+Registry Admin ID:
+Admin Zip:
+207003
+Admin City:
+WANLI DISTRICT
+Admin Email:
+HONGCHHOANMAN@GMAIL.COM
+Admin Phone:
++886.989670897
+Admin State:
+NEW TAIPEI CITY
+Admin Address:
+NO. 20, XIAO 4TH ST.
+Admin Country:
+TW
+Admin Last Name:
+CHANG
+Admin First Name:
+HUNGCHANG
+Admin Organization:
+PIPAPIPA ART
+Registry Tech ID:
+Tech Zip:
+207003
+Tech City:
+WANLI DISTRICT
+Tech Email:
+HONGCHHOANMAN@GMAIL.COM
+Tech Phone:
++886.989670897
+Tech State:
+NEW TAIPEI CITY
+Tech Address:
+NO. 20, XIAO 4TH ST.
+Tech Country:
+TW
+Tech Last Name:
+CHANG
+Tech First Name:
+HUNGCHANG
+Tech Organization:
+PIPAPIPA ART
+Name Server:
+KHLOE.NS.CLOUDFLARE.COM.
+Name Server:
+LEO.NS.CLOUDFLARE.COM.
+DNSSEC:
+unsigned
+URL of the ICANN WHOIS Data Problem Reporting System:
+http://wdprs.internic.net/
+>>> Last update of WHOIS database:
+2025-12-06T09:29:07Z <<<
+The Data in Cloudflare's WHOIS database is provided by Cloudflare for:
+information purposes, and to assist persons in obtaining information about or:
+related to a domain name registration record. Cloudflare does not guarantee:
+its accuracy. By submitting a WHOIS query, you agree that you will use this Data:
+only for lawful purposes and that, under no circumstances will you use this Data to::
+(1) allow, enable, or otherwise support the transmission of mass unsolicited,:
+commercial advertising or solicitations via e-mail (spam); or:
+(2) enable high volume, automated, electronic processes that apply to:
+Cloudflare (or its systems).:
+Cloudflare reserves the right to modify these terms at any time.:
+By submitting this query, you agree to abide by this policy.:
